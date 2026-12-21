@@ -1,3 +1,5 @@
+<img src="./assets/cover.svg" alt="" width="100%" />
+
 # Mohamed Hamoum
 
 **Backend-oriented full-stack developer** building web applications, SaaS platforms, and AI-assisted tools.
@@ -12,21 +14,17 @@ I’m currently working on an e-commerce SaaS dashboard and exploring retrieval-
 
 ## Selected projects
 
-| Project | Focus |
-| --- | --- |
-| [AI Codebase Assistant](https://github.com/latum0/ai-codebase-assistant) | A RAG application for asking questions about codebases using semantic search and source attribution. Built with NestJS and TypeScript. |
-| [HR & Payroll](https://github.com/latum0/hrpayroll) | An API for employee management and payroll workflows using Express, Prisma, and MySQL. |
-| [Portfolio](https://mohammed-hamoum.vercel.app/) | My portfolio featuring projects, experience, and education. Built with Next.js and React. |
+- **[AI Codebase Assistant](https://github.com/latum0/ai-codebase-assistant)** — A RAG application for asking questions about codebases using semantic search and source attribution. Built with NestJS and TypeScript.
+- **[HR & Payroll](https://github.com/latum0/hrpayroll)** — An API for employee management and payroll workflows using Express, Prisma, and MySQL.
+- **[Portfolio](https://mohammed-hamoum.vercel.app/)** — My portfolio featuring projects, experience, and education. Built with Next.js and React.
 
 ## Tech stack
 
-| Area | Technologies |
-| --- | --- |
-| Backend | Node.js, NestJS, Express, REST APIs, JWT |
-| Frontend | Next.js, React, React Native, Redux, Tailwind CSS |
-| Data | MySQL, MongoDB, Prisma, Mongoose |
-| AI | RAG, embeddings, semantic search, LLM APIs |
-| Tools | TypeScript, Git, Docker, CI/CD, Jest, Supertest |
+**Backend** · Node.js, NestJS, Express, REST APIs, JWT  
+**Frontend** · Next.js, React, React Native, Redux, Tailwind CSS  
+**Data** · MySQL, MongoDB, Prisma, Mongoose  
+**AI** · RAG, embeddings, semantic search, LLM APIs  
+**Tools** · TypeScript, Git, Docker, CI/CD, Jest, Supertest
 
 ## GitHub statistics
 
