@@ -1,43 +1,34 @@
-<div align="center">
-  <img src="./assets/header.svg" alt="Mohamed Hamoum · Full-Stack Developer" width="100%" />
+# Mohamed Hamoum
 
-  <p>
-    <img src="https://komarev.com/ghpvc/?username=latum0&label=Profile%20views&color=0d9488&style=flat" alt="Profile views" />
-    <img src="https://img.shields.io/github/followers/latum0?label=Followers&style=flat&color=0891b2" alt="GitHub followers" />
-    <img src="https://img.shields.io/github/repos/latum0?label=Public%20repos&style=flat&color=7c3aed" alt="Public repositories" />
-  </p>
-  <a href="https://mohammed-hamoum.vercel.app/">Portfolio</a> · <a href="https://github.com/latum0?tab=repositories">Repositories</a>
-</div>
+**Backend-oriented full-stack developer** building web applications, SaaS platforms, and AI-assisted tools.
 
-## 👨‍💻 About me
+[Portfolio](https://mohammed-hamoum.vercel.app/) · [GitHub repositories](https://github.com/latum0?tab=repositories)
 
-I’m a backend-oriented full-stack developer and a Software Engineering master’s graduate. I build web applications and enjoy integrating AI into practical products.
+## About
 
-```ts
-const mohamed = {
-  role: "Full-Stack Developer",
-  focus: ["Backend", "SaaS", "AI applications"],
-  experience: "BigNova · NBoosti HR SaaS and referral platform",
-  building: "E-Commerce SaaS Dashboard",
-  stack: ["NestJS", "Next.js", "TypeScript", "React", "MySQL", "Prisma"],
-};
-```
+I’m a Software Engineering master’s graduate with experience developing features across the frontend and backend. At BigNova, I contributed to NBoosti, a production HR SaaS and referral platform, including REST APIs, access control, testing, and deployment workflows.
 
-| 🚀 Currently building | 🧠 Exploring | 🤝 Collaborating | 💬 Ask me about |
-| --- | --- | --- | --- |
-| E-Commerce SaaS | RAG and LLM integration | Full-stack and SaaS projects | NestJS, Next.js, React |
+I’m currently working on an e-commerce SaaS dashboard and exploring retrieval-augmented generation for codebase analysis.
 
-## 🛠️ Skills
+## Selected projects
 
-**Backend** · Node.js, NestJS, Express, REST APIs, JWT  
-**Frontend** · Next.js, React, React Native, Redux, Tailwind CSS  
-**Data** · MySQL, MongoDB, Prisma, Mongoose  
-**AI** · RAG, embeddings, semantic search, LLM APIs  
-**Tools and testing** · Git, Docker, CI/CD, Jest, Supertest
+| Project | Focus |
+| --- | --- |
+| [AI Codebase Assistant](https://github.com/latum0/ai-codebase-assistant) | A RAG application for asking questions about codebases using semantic search and source attribution. Built with NestJS and TypeScript. |
+| [HR & Payroll](https://github.com/latum0/hrpayroll) | An API for employee management and payroll workflows using Express, Prisma, and MySQL. |
+| [Portfolio](https://mohammed-hamoum.vercel.app/) | My portfolio featuring projects, experience, and education. Built with Next.js and React. |
 
-## 📊 GitHub statistics
+## Tech stack
 
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=latum0&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=latum0&layout=compact&theme=github_dark&hide_border=true" alt="Most used languages" />
-</div>
+| Area | Technologies |
+| --- | --- |
+| Backend | Node.js, NestJS, Express, REST APIs, JWT |
+| Frontend | Next.js, React, React Native, Redux, Tailwind CSS |
+| Data | MySQL, MongoDB, Prisma, Mongoose |
+| AI | RAG, embeddings, semantic search, LLM APIs |
+| Tools | TypeScript, Git, Docker, CI/CD, Jest, Supertest |
+
+## GitHub statistics
+
+<img height="160" src="https://github-readme-stats.vercel.app/api?username=latum0&show_icons=true&theme=transparent&hide_border=true" alt="GitHub statistics" />
+<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=latum0&layout=compact&theme=transparent&hide_border=true" alt="Most used languages" />
